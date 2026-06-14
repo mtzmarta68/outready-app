@@ -1,17 +1,31 @@
-# outready
+# OutReady — Flutter Android Application
 
-A new Flutter project.
+OutReady is an IoT-based Android application that monitors outdoor 
+environmental conditions in real time and provides personalised 
+guidance for physical activities.
 
-## Getting Started
+## Features
+- Live sensor data display (temperature, humidity, pressure, light)
+- Activity Score algorithm (0-100)
+- AI advisory powered by Gemini 2.5 Flash
+- Historical data charts (weekly/monthly)
+- Running routes map for Craiova
+- Local push notifications for extreme conditions
 
-This project is a starting point for a Flutter application.
+## Tech Stack
+- Flutter / Dart
+- Firebase Realtime Database
+- Cloud Firestore
+- Firebase Authentication
+- Google Maps SDK
+- Gemini API
 
-A few resources to get you started if this is your first Flutter project:
+## Setup
+1. Clone the repository
+2. Add your API keys in `lib/services/ai_service.dart`
+3. Configure Firebase using `firebase.json`
+4. Run `flutter pub get`
+5. Run `flutter run`
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Related Repository
+- [ESP32 Firmware](https://github.com/mtzmarta68/outready-firmware)
