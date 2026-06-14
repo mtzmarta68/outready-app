@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "475345568222",
+    "firebase_url": "https://outready-af38a-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "outready-af38a",
+    "storage_bucket": "outready-af38a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:475345568222:android:4bb96f1955d5aab0169d4f",
+        "android_client_info": {
+          "package_name": "com.example.outready"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAeITk_1kGiKkuUmRURk1YtJx-juhf5BAs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
